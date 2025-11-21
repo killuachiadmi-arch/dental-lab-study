@@ -1,0 +1,72 @@
+body {
+    font-family: 'Georgia', serif; /* Cozy, readable font */
+    background-color: #f5f1e8; /* Warm cream */
+    color: #4a4a4a; /* Soft gray */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #d4b996; /* Muted brown */
+    padding: 2rem;
+    text-align: center;
+    border-bottom: 2px solid #c9a96e;
+}
+
+h1, h2 {
+    color: #6b5b4a; /* Darker brown */
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    background-color: #e8dcc0; /* Light tan */
+    margin: 0;
+}
+
+nav li {
+    margin: 0 1rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4a4a4a;
+    padding: 1rem;
+    display: block;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #d4b996;
+    border-radius: 5px;
+}
+
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: #fffaf0; /* Very light cream */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #d4b996;
+    color: #fff;
+    margin-top: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+    }
+    nav li {
+        margin: 0.5rem 0;
+    }
+}
